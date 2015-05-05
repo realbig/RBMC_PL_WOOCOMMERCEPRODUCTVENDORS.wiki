@@ -2,9 +2,9 @@
 
 ## URL's to know
 _(see information about `vendors_slug` and `vendor_slug` below in [MLM Settings](#user-content-mlm-settings))_
-  - /shop/`vendor_slug`/ : This is your vendor's shop page. Anything purchased through here will be accredited to the vendor
-  - /`vendors_slug`/`vendor_slug`/ : This is the vendor's report page. Viewable by the applicable vendor, admins, or any vendors that are ancestors
-  - /`vendors_slug`/`vendor_slug`/modify/ : This is how the admin, ancestor vendors, and vendors themselves can modify their vendor-related settings (name, email, phone, slug, tier, parent)
+- /shop/`vendor_slug`/ : This is your vendor's shop page. Anything purchased through here will be accredited to the vendor
+- /`vendors_slug`/`vendor_slug`/ : This is the vendor's report page. Viewable by the applicable vendor, admins, or any vendors that are ancestors
+- /`vendors_slug`/`vendor_slug`/modify/ : This is how the admin, ancestor vendors, and vendors themselves can modify their vendor-related settings (name, email, phone, slug, tier, parent)
 
 ## Sales Leader / Site Admin Information
 
@@ -36,9 +36,9 @@ First you can see the date-picker. This is a per-literal-month basis. You can se
 #### Totals
 Next is the totals. You have "Sales" and "Commission". The "Sales" figure shows total net sales for the date period. If the current vendor is a level 1, they also can see a "Sales Bonus" below the total figure. This is calculated by the following parameters:
 
-  - Must have a least 10 child vendors.
-  - Each child vendor must have at least $100 in sales for the month period.
-  - Date range must be only one month.
+- Must have a least 10 child vendors.
+- Each child vendor must have at least $100 in sales for the month period.
+- Date range must be only one month.
 
 The "Commission" figure shows the total commission, as well as the pending commission. Any commission that is attached to an order that is not at least 30 days old **from today** is considered pending. Any commission that is attached to an order that is at least 30 days old **from today** is considered final, and is added to the total.
 
@@ -53,7 +53,7 @@ This page can be accessed by either entering the proper url `/{vendors_slug}/{ve
 
 This page is fairly dynamic. There are 4 situations possible when viewing this page:
 
-  1) You are a site admin / sales leader: You can view and edit all vendor information immediately (including deletion of the vendor)
-  2) You are an ancestor vendor of the page being viewed: You can edit only the parent and commission tier. Personal information is not editable / viewable. All changes will not be immediate, but rather be pending approval from the sales leader / site admin (explained above).
-  3) You are the vendor of the page being viewed: You can edit your personal information (email, phone, slug, name), but you cannot edit your parent or your commission tier. Only personal information is viewable. All changes are immediate.
-  4) You are a vendor, but not the current vendor being viewed, or an ancestor OR you are not logged in: The page simply shows an error saying "Cannot view this `vendor_verbage`".
+1. You are a site admin / sales leader: You can view and edit all vendor information immediately (including deletion of the vendor)
+2. You are an ancestor vendor of the page being viewed: You can edit only the parent and commission tier. Personal information is not editable / viewable. All changes will not be immediate, but rather be pending approval from the sales leader / site admin (explained above).
+3. You are the vendor of the page being viewed: You can edit your personal information (email, phone, slug, name), but you cannot edit your parent or your commission tier. Only personal information is viewable. All changes are immediate.
+4. You are a vendor, but not the current vendor being viewed, or an ancestor OR you are not logged in: The page simply shows an error saying "Cannot view this `vendor_verbage`".
