@@ -17,7 +17,7 @@ By visiting (from the admin bar on left) WooCommerce->Reports->`vendor_verbage`,
 NOTE: If you're looking for more specific reports, visit the individual vendor report pages (`/{vendors_slug}/{vendor_slug}/`)
 
 ### Vendor Updates / Modifications
-This page is accessible via (from the admin bar on settings) WooCommerce->Distributor Updates. This page shows all pending vendor changes. Whenever a vendor attempts to change something about one of his descendants (parent, commission tier, or deletion), the change is not made, but is shown in this list. You can see the current change count next to the menu item for quick reference. The pending change is also viewable to the vendor who is having the change made to them.
+This page is accessible via (from the admin bar on settings) WooCommerce->Distributor Updates. This page shows all pending vendor changes. Whenever a vendor attempts to change something about one of his descendants (parent, commission tier, or deletion), the change is not made, but is shown in this list. You can see the current change count next to the menu item for quick reference. The pending change is also viewable to the vendor who is having the change made to them and to the vendor who made it.
 
 You may either hit the green check mark to approve and push the change, or hit the red "x" to dismiss the change.
 
